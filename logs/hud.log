@@ -1,0 +1,20 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.10.11)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+[HUD] Connecting to CARLA...
+[HUD] UDP 127.0.0.1:61200
+[HUD] Running — ESC to quit
+[HUD] World changed to Town03 (id=3060942264577839576)
+[HUD] ACC OFF spd=0 set=0 gap=1 mode=0 raw_set=0 raw_gap=0 rx=1
+[HUD] ACC ON spd=45 set=45 gap=1 mode=1 raw_set=0 raw_gap=0 rx=284
+[HUD] Camera attached ev=2761 world=3060942264577839576
+[HUD] Alive (loop #235, world=3060942264577839576)
+[HUD] ACC OFF spd=0 set=0 gap=1 mode=0 raw_set=0 raw_gap=0 rx=611
+[HUD] ACC ON spd=0 set=0 gap=1 mode=3 raw_set=0 raw_gap=0 rx=823
+[HUD] ACC ON spd=0 set=0 gap=2 mode=3 raw_set=0 raw_gap=0 rx=825
+[HUD] Alive (loop #529, world=3060942264577839576)
+[HUD] ACC OFF spd=0 set=0 gap=2 mode=0 raw_set=0 raw_gap=0 rx=950
+[HUD] ACC ON spd=0 set=0 gap=2 mode=3 raw_set=0 raw_gap=0 rx=1022
+[HUD] ACC ON spd=0 set=0 gap=1 mode=3 raw_set=0 raw_gap=0 rx=1025
+[HUD] Alive (loop #819, world=3060942264577839576)
+[HUD] Alive (loop #1109, world=3060942264577839576)
+[HUD] Alive (loop #1399, world=3060942264577839576)

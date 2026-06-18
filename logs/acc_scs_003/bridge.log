@@ -1,0 +1,1066 @@
+[BRIDGE] Connecting to CARLA...
+[BRIDGE] CARLA connected — map=Carla/Maps/Town03
+[BRIDGE] Initialising CAN bus...
+[BRIDGE] CAN bus OK: PCAN_USBBUS1
+[BRIDGE] Spawning EV via CARLA API...
+[BRIDGE] Map: Carla/Maps/Town03
+[BRIDGE] Spawn point from xodr: Location(x=-88.702934, y=-123.908943, z=0.227800)
+[BRIDGE] ev spawned id=631 at spawn[0] Location(x=-88.702934, y=-123.908943, z=0.527800)
+[BRIDGE] Waiting for tv actor from ScenarioRunner...
+[BRIDGE] WARNING: tv not found - continuing without target vehicle
+[BRIDGE] Running - Ctrl+C to stop
+[BRIDGE] DUT latest CAN mapping active
+[BRIDGE] STM32 buttons:
+         PA3  -> ACC ON/OFF
+         PC13 -> SET SPEED UP
+         PA0  -> SET SPEED DOWN
+         PB1  -> GAP UP
+         PA6  -> GAP DOWN
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x402] arb=0 ACC_avl=0 LKA_avl=0 LCC_avl=0 AEB_avl=0 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=3.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=14.60kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=58% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=57% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=55% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=53% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=51% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=50% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=49% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=48% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=47% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=45% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=44% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=42% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=40% brk=0% str=0.0deg
+[TX->DUT] ego=10.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.00m
+[APPLY] thr=0.420 brk=0.000 steer=0.000 spd=10.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=39% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=7.80kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=38% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=37% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=35% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=34% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=33% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=32% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=31% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=30% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=29% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=28% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=27% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=26% brk=0% str=0.0deg
+[APPLY] thr=0.270 brk=0.000 steer=0.000 spd=12.9kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=5.20kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=13.7kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.00m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=13.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=20% brk=0% str=0.0deg
+[APPLY] thr=0.200 brk=0.000 steer=0.000 spd=14.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=4.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=19% brk=0% str=0.0deg
+[TX->DUT] ego=14.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.00m
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.89kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=20% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=19% brk=0% str=0.0deg
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.89kph
+[TX->DUT] ego=14.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.89kph
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.89kph
+[TX->DUT] ego=14.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.89kph
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.80kph
+[TX->DUT] ego=14.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.190 brk=0.000 steer=0.000 spd=14.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.00m gap_err=0.00m spd_err=3.80kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=19kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=19kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=14.5kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=19kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=27% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=26% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[TX->DUT] ego=15.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.0kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.69kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.19kph
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.19kph
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.01m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.19kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.02m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.30kph
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.30kph
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.02m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.30kph
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.7kph
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.02m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.02m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=4.50kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=4.50kph
+[TX->DUT] ego=15.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.02m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=13.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=0.00kph
+[TX->DUT] ego=11.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=11.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=53% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=54% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=55% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=54% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=53% brk=0% str=0.0deg
+[APPLY] thr=0.540 brk=0.000 steer=0.000 spd=9.5kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=52% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=51% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=50% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=49% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=9.70kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=48% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=47% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=45% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=44% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=43% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=42% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=40% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=39% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=38% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=37% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=36% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=35% brk=0% str=0.0deg
+[TX->DUT] ego=13.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.350 brk=0.000 steer=0.000 spd=13.2kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=34% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=33% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=32% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=6.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=31% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=30% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=29% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=14.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=43% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=44% brk=0% str=0.0deg
+[TX->DUT] ego=11.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.430 brk=0.000 steer=0.000 spd=11.2kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=45% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=44% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.02m gap_err=0.00m spd_err=8.70kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=43% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=42% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=41% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=40% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=39% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=38% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=37% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=36% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=35% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=34% brk=0% str=0.0deg
+[APPLY] thr=0.350 brk=0.000 steer=0.000 spd=13.3kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=33% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=32% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=31% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=30% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=6.09kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=29% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=28% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=27% brk=0% str=0.0deg
+[TX->DUT] ego=14.7kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.270 brk=0.000 steer=0.000 spd=14.7kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=26% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=5.09kph
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.89kph
+[TX->DUT] ego=15.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.80kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.80kph
+[TX->DUT] ego=15.3kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.03m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.69kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.04m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.03m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.04m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.04m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.04m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[TX->DUT] ego=15.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.05m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.59kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.50kph
+[TX->DUT] ego=15.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.06m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.50kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.06m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.06m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.02m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.01m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.04m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.06m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.50kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.59kph
+[TX->DUT] ego=15.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.07m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.59kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.69kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.07m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.69kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.07m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.69kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.69kph
+[TX->DUT] ego=15.3kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.07m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.80kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.89kph
+[TX->DUT] ego=15.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.07m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=5.00kph
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=5.00kph
+[TX->DUT] ego=15.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.08m
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=5.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.89kph
+[TX->DUT] ego=15.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.08m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[APPLY] thr=0.250 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.07m gap_err=0.00m spd_err=4.89kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[TX->DUT] ego=15.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.08m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.89kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.89kph
+[TX->DUT] ego=15.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.08m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.80kph
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.69kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.4kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.08m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.59kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.59kph
+[TX->DUT] ego=15.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.09m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.39kph
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.09m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.39kph
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.30kph
+[TX->DUT] ego=15.7kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.09m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.09m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.09m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.10m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.10m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.10m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.10m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.10m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.11m
+[APPLY] thr=0.210 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.19kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=21% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.8kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.11m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.8kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.30kph
+[TX->DUT] ego=15.7kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.11m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.11m gap_err=0.00m spd_err=4.30kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.11m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.09m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.06m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.01m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.02m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.19m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.24m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.04m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.47m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.52m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.52m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=1 LCC_avl=1 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.53m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.55m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.53m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.53m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.54m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.52m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.52m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.53m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.52m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.52m gap_err=0.00m spd_err=4.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.53m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.51m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.41m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=-0.33m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=-0.22m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.08m gap_err=0.00m spd_err=4.50kph
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=0.22m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=0.48m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=1.00m gap_err=0.00m spd_err=4.39kph
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=1.13m
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=1.59m gap_err=0.00m spd_err=4.50kph
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=2.23m gap_err=0.00m spd_err=4.50kph
+[TX->DUT] ego=15.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=2.38m
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=2.91m gap_err=0.00m spd_err=4.50kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=22% brk=0% str=0.0deg
+[APPLY] thr=0.220 brk=0.000 steer=0.000 spd=15.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=3.84m gap_err=0.00m spd_err=4.89kph
+[TX->DUT] ego=15.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=3.94m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.2kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=26% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=28% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=27% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=4.66m gap_err=0.00m spd_err=5.39kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=32% brk=0% str=0.0deg
+[APPLY] thr=0.270 brk=0.000 steer=0.000 spd=13.7kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=31% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=30% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=29% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=28% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=27% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=26% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=5.20kph
+[TX->DUT] ego=14.9kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=5.67m
+[APPLY] thr=0.260 brk=0.000 steer=0.000 spd=14.9kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=28% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=27% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=26% brk=0% str=0.0deg
+[APPLY] thr=0.260 brk=0.000 steer=0.000 spd=14.9kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=5.20kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=25% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=24% brk=0% str=0.0deg
+[TX->DUT] ego=15.3kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=7.68m
+[APPLY] thr=0.240 brk=0.000 steer=0.000 spd=15.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=4.69kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=23% brk=0% str=0.0deg
+[APPLY] thr=0.230 brk=0.000 steer=0.000 spd=15.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=4.59kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=54% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.44m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.4kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[TX->DUT] ego=0.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.46m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.48m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.49m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.50m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.50m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.50m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.53m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.53m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.56m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[TX->DUT] ego=0.7kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.57m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.7kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.40kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.57m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.40kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.3kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.60kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.58m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.70kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.59m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.60m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.61m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.60kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.63m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.64m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.60kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.6kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.65m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.79kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.67m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.5kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.68m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.5kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.50kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.68m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.67m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.65m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.64m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.63m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.62m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.60m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.79kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.60m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.58m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.79kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.57m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.57m
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.56m
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.55m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=20.00kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.54m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[TX->DUT] ego=0.0kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.53m
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.53m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x400] ACC=0 AEB=0 mode=0 target=0kph thr=0% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=0 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[APPLY] thr=0.000 brk=0.000 steer=0.000 spd=0.0kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=0.00kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=20kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x402] arb=6 ACC_avl=1 LKA_avl=0 LCC_avl=0 AEB_avl=1 drv_ovr=0 safe_ovr=0
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=19.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=19kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=18.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=18kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=17.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=17kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=16.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=16kph thr=60% brk=0% str=0.0deg
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.90kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=60% brk=0% str=0.0deg
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=15.00kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.51m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[TX->DUT] ego=0.1kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[TX->DUT] ego=0.2kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.52m
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.2kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=14.90kph
+[APPLY] thr=0.600 brk=0.000 steer=0.000 spd=0.1kph
+[RX<-DUT 0x401] TTC=99.99s lane_err=5.00m gap_err=0.00m spd_err=13.30kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=58% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=56% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=54% brk=0% str=0.0deg
+[TX->DUT] ego=4.6kph tv_present=0 dist=200.0m rel=0.0kph lane_valid=1 offset=9.69m
+[APPLY] thr=0.560 brk=0.000 steer=0.000 spd=4.6kph
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=53% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=51% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=49% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=47% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=46% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=45% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=44% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=42% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=41% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=40% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=38% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=37% brk=0% str=0.0deg
+[RX<-DUT 0x400] ACC=1 AEB=0 mode=1 target=15kph thr=36% brk=0% str=0.0deg

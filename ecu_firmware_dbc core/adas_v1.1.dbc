@@ -1,0 +1,90 @@
+VERSION "MiniHIL_ADAS_v1.1"
+
+NS_ :
+BS_:
+BU_: SIM FIU DUT UI PYTHON
+
+BO_ 256 VehicleState: 8 SIM
+ SG_ VehicleSpeed      : 0|16@1+ (0.1,0) [0|250] "kph" DUT
+ SG_ SteeringAngle     : 16|16@1- (0.1,0) [-720|720] "deg" DUT
+ SG_ YawRate           : 32|16@1- (0.01,0) [-100|100] "deg/s" DUT
+
+BO_ 257 TargetVehicle: 8 SIM
+ SG_ TV_Present        : 0|1@1+ (1,0) [0|1] "" DUT
+ SG_ TV_Distance       : 1|15@1+ (0.1,0) [0|200] "m" DUT
+ SG_ TV_RelSpeed       : 16|16@1- (0.1,0) [-100|100] "kph" DUT
+
+BO_ 258 LaneModel: 8 SIM
+ SG_ LaneOffset        : 0|16@1- (0.01,0) [-5|5] "m" DUT
+ SG_ LaneRadius        : 16|16@1+ (1,0) [0|5000] "m" DUT
+ SG_ LaneValid         : 32|1@1+ (1,0) [0|1] "" DUT
+
+BO_ 259 DriverState: 8 SIM
+ SG_ BrakePedal            : 0|8@1+ (1,0) [0|100] "%" DUT
+ SG_ AcceleratorPedal      : 8|8@1+ (1,0) [0|100] "%" DUT
+ SG_ DriverSteeringTorque  : 16|16@1- (0.1,0) [-20|20] "Nm" DUT
+
+BO_ 768 DriverCommand: 8 UI
+ SG_ ACC_Enable        : 0|1@1+ (1,0) [0|1] "" DUT
+ SG_ LKA_Enable        : 1|1@1+ (1,0) [0|1] "" DUT
+ SG_ LCC_Enable        : 2|1@1+ (1,0) [0|1] "" DUT
+ SG_ AEB_Enable        : 3|1@1+ (1,0) [0|1] "" DUT
+ SG_ SetSpeed          : 8|8@1+ (1,0) [0|200] "kph" DUT
+ SG_ GapLevel          : 16|2@1+ (1,0) [0|3] "" DUT
+
+BO_ 1024 ADASOutput: 8 DUT
+ SG_ ACC_Active        : 0|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ LKA_Active        : 1|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ LCC_Active        : 2|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ AEB_Active        : 3|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ ACC_Mode          : 4|2@1+ (1,0) [0|3] "" PYTHON
+ SG_ TargetSpeedCmd    : 8|8@1+ (1,0) [0|200] "kph" PYTHON
+ SG_ ThrottleRequest   : 16|8@1+ (1,0) [0|100] "%" PYTHON
+ SG_ BrakeRequest      : 24|8@1+ (1,0) [0|100] "%" PYTHON
+ SG_ SteeringRequest   : 32|16@1- (0.1,0) [-360|360] "deg" PYTHON
+ SG_ SetSpeedCmd       : 48|8@1+ (1,0) [0|200] "kph" PYTHON
+ SG_ GapLevel          : 56|2@1+ (1,1) [1|4] "" PYTHON
+
+BO_ 1025 ADASDebug: 8 DUT
+ SG_ TTC               : 0|16@1+ (0.01,0) [0|100] "s" PYTHON
+ SG_ LaneCenterError   : 16|16@1- (0.01,0) [-5|5] "m" PYTHON
+ SG_ GapError          : 32|16@1- (0.01,0) [-100|100] "m" PYTHON
+ SG_ SpeedError        : 48|16@1- (0.01,0) [-100|100] "kph" PYTHON
+
+BO_ 1026 ADASStatus: 8 DUT
+ SG_ ArbitrationSource    : 0|8@1+ (1,0) [0|10] "" PYTHON
+ SG_ ACC_Available        : 8|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ LKA_Available        : 9|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ LCC_Available        : 10|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ AEB_Available        : 11|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ DriverOverrideActive : 12|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ SafetyOverrideActive : 13|1@1+ (1,0) [0|1] "" PYTHON
+
+BO_ 1280 HIL_Control: 8 PYTHON
+ SG_ FaultEnable       : 0|1@1+ (1,0) [0|1] "" FIU
+ SG_ FaultMode         : 1|3@1+ (1,0) [0|7] "" FIU
+ SG_ FreezeEnable      : 4|1@1+ (1,0) [0|1] "" FIU
+ SG_ FaultSequenceID   : 8|8@1+ (1,0) [0|255] "" FIU
+ SG_ TargetMsgID       : 16|16@1+ (1,0) [0|2047] "" FIU
+ SG_ TargetSignalID    : 32|8@1+ (1,0) [0|255] "" FIU
+ SG_ Reserved          : 40|24@1+ (1,0) [0|0] "" FIU
+
+BO_ 1281 HIL_FaultParam: 8 PYTHON
+ SG_ DelayTimeMs       : 0|16@1+ (1,0) [0|5000] "ms" FIU
+ SG_ CorruptValue      : 16|16@1+ (1,0) [0|65535] "" FIU
+ SG_ ReplaceValue      : 32|16@1+ (1,0) [0|65535] "" FIU
+
+BO_ 1282 HIL_Timing: 8 PYTHON
+ SG_ StartTimeMs       : 0|16@1+ (1,0) [0|60000] "ms" FIU
+ SG_ DurationMs        : 16|16@1+ (1,0) [0|60000] "ms" FIU
+
+BO_ 1283 HIL_Status: 8 FIU
+ SG_ FaultActive       : 0|1@1+ (1,0) [0|1] "" PYTHON
+ SG_ FaultModeStatus   : 1|3@1+ (1,0) [0|7] "" PYTHON
+ SG_ ErrorCode         : 8|8@1+ (1,0) [0|255] "" PYTHON
+
+BO_ 1284 TestControl: 8 PYTHON
+ SG_ TestCaseID        : 0|16@1+ (1,0) [0|65535] "" DUT
+ SG_ StartTest         : 16|1@1+ (1,0) [0|1] "" DUT
+ SG_ StopTest          : 17|1@1+ (1,0) [0|1] "" DUT
+ SG_ ResetTest         : 18|1@1+ (1,0) [0|1] "" DUT

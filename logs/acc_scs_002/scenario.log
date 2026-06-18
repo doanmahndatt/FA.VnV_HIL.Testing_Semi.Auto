@@ -1,0 +1,12 @@
+Preparing scenario: acc_scs_002: Cut-in/out sunny day tv=truck @3m/s
+ScenarioManager: Running scenario acc_scs_002: Cut-in/out sunny day tv=truck @3m/s
+Actor(id=2228, type=vehicle.carlamotors.carlacola) couldn't perform the expected lane change
+[INFO] Skip cleanup → batch will handle actors
+ScenarioManager: Terminated due to failure
+Nothing to analyze, this scenario has no criteria
+[INFO] Scenario finished – evaluation handled by KPI
+Please run with --output for further information
+Destroying ego vehicle 2227
+No more scenarios .... Exiting
+INFO:  Found the required file in cache!  Carla/Maps/Nav/Town03.bin 
+INFO:  Found the required file in cache!  Carla/Maps/TM/Town03.bin 

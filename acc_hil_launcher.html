@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>ACC HIL Test Launcher</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.5;
+     background:#f8fafc;color:#0f172a;padding:20px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+      padding:16px;margin-bottom:12px}
+button{cursor:pointer;font-family:inherit;font-size:13px;border-radius:6px;
+       padding:6px 14px;border:1px solid #cbd5e1;background:#f8fafc;color:#374151}
+button:hover{background:#e2e8f0}
+.btn-start{background:#16A34A;color:#fff;border-color:#16A34A;
+           padding:8px 24px;font-size:14px;font-weight:600}
+.btn-start:hover{background:#15803d}
+.btn-stop{background:#DC2626;color:#fff;border-color:#DC2626;
+          padding:8px 24px;font-size:14px;font-weight:600}
+.btn-connect{background:#2563EB;color:#fff;border-color:#2563EB}
+.tabs{display:flex;border-bottom:2px solid #e2e8f0;margin-bottom:14px}
+.tab{border:none;background:none;padding:8px 16px;font-size:13px;
+     color:#64748b;border-bottom:2px solid transparent;margin-bottom:-2px;cursor:pointer}
+.tab.active{color:#2563EB;border-bottom-color:#2563EB;font-weight:600}
+.badge{display:inline-block;padding:2px 8px;border-radius:10px;
+       font-size:11px;font-weight:600}
+.progress-bar{background:#e2e8f0;border-radius:6px;height:8px;overflow:hidden;margin:8px 0}
+.progress-fill{height:100%;background:#2563EB;transition:width 0.3s}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:#f1f5f9;padding:8px 12px;text-align:left;
+   border-bottom:2px solid #e2e8f0;font-weight:600;color:#475569}
+td{padding:7px 12px;border-bottom:1px solid #f1f5f9;vertical-align:middle}
+tr:hover td{background:#f8fafc}
+.kpi-bar-bg{background:#e2e8f0;border-radius:4px;height:8px;width:120px;overflow:hidden}
+.kpi-bar-fill{height:100%;border-radius:4px}
+#log-box{background:#0f172a;color:#94a3b8;font-family:'Consolas',monospace;
+         font-size:12px;padding:12px;border-radius:8px;height:360px;
+         overflow-y:auto;line-height:1.7}
+.conn-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,99,235,0.5)}50%{box-shadow:0 0 0 6px rgba(37,99,235,0)}}
+select,input[type=number]{border:1px solid #cbd5e1;border-radius:6px;
+  padding:5px 8px;font-size:13px;background:#fff}
+</style>
+</head>
+<body>
+
+<div id="app"></div>
+
+<script>
+// ── Data ──────────────────────────────────────────────────────
+const ALL_CASES = [{"id":"acc_scs_001","name":"Cut-in/out sunny day tv=car @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_002","name":"Cut-in/out sunny day tv=truck @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_003","name":"Cut-in/out sunny day tv=bus @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_004","name":"Cut-in/out sunny day tv=car @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_005","name":"Cut-in/out sunny day tv=truck @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_006","name":"Cut-in/out sunny day tv=bus @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_007","name":"Cut-in/out rain day tv=car @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_008","name":"Cut-in/out rain day tv=truck @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_009","name":"Cut-in/out rain day tv=bus @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_010","name":"Cut-in/out rain day tv=car @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_011","name":"Cut-in/out rain day tv=truck @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_012","name":"Cut-in/out rain day tv=bus @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_013","name":"Cut-in/out rain night tv=car @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_014","name":"Cut-in/out rain night tv=truck @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_015","name":"Cut-in/out rain night tv=bus @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_016","name":"Cut-in/out rain night tv=car @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_017","name":"Cut-in/out rain night tv=truck @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_018","name":"Cut-in/out rain night tv=bus @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_019","name":"Cut-in/out fog day tv=car @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_020","name":"Cut-in/out fog day tv=truck @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_021","name":"Cut-in/out fog day tv=bus @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_022","name":"Cut-in/out fog day tv=car @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_023","name":"Cut-in/out fog day tv=truck @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_024","name":"Cut-in/out fog day tv=bus @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_025","name":"Cut-in/out fog night tv=car @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_026","name":"Cut-in/out fog night tv=truck @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_027","name":"Cut-in/out fog night tv=bus @3m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_028","name":"Cut-in/out fog night tv=car @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_029","name":"Cut-in/out fog night tv=truck @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_030","name":"Cut-in/out fog night tv=bus @6m/s","groups":["A","T"],"kpis":["A-01","A-02","A-04","A-05","T-01","T-02","T-03"],"stype":"cutin"},{"id":"acc_scs_031","name":"Free-speed tracking set=20km/h sunny day","groups":["A"],"kpis":["A-03"],"stype":"free"},{"id":"acc_scs_032","name":"Free-speed tracking set=40km/h sunny day","groups":["A"],"kpis":["A-03"],"stype":"free"},{"id":"acc_scs_033","name":"Free-speed tracking set=60km/h rain day","groups":["A"],"kpis":["A-03"],"stype":"free"},{"id":"acc_scs_034","name":"Free-speed tracking set=40km/h rain night","groups":["A"],"kpis":["A-03"],"stype":"free"},{"id":"acc_scs_035","name":"Free-speed tracking set=60km/h fog day","groups":["A"],"kpis":["A-03"],"stype":"free"},{"id":"acc_scs_036","name":"Gap level 1 → 3m steady state","groups":["A"],"kpis":["A-06"],"stype":"cutin"},{"id":"acc_scs_037","name":"Gap level 2 → 5m steady state","groups":["A"],"kpis":["A-06"],"stype":"cutin"},{"id":"acc_scs_038","name":"Gap level 3 → 7m steady state","groups":["A"],"kpis":["A-06"],"stype":"cutin"},{"id":"acc_scs_039","name":"Gap level 4 → 10m steady state","groups":["A"],"kpis":["A-06"],"stype":"cutin"},{"id":"acc_scs_040","name":"Gap level 2 → 5m steady state","groups":["A"],"kpis":["A-06"],"stype":"cutin"},{"id":"acc_scs_041","name":"CARLA control rejection detection sunny day","groups":["E"],"kpis":["E-01"],"stype":"fault_inject"},{"id":"acc_scs_042","name":"CARLA control rejection detection rain day","groups":["E"],"kpis":["E-01"],"stype":"fault_inject"},{"id":"acc_scs_043","name":"CARLA control rejection detection fog day","groups":["E"],"kpis":["E-01"],"stype":"fault_inject"},{"id":"acc_scs_044","name":"CARLA control rejection detection rain night","groups":["E"],"kpis":["E-01"],"stype":"fault_inject"},{"id":"acc_scs_045","name":"CARLA control rejection detection fog night","groups":["E"],"kpis":["E-01"],"stype":"fault_inject"},{"id":"acc_scs_046","name":"ACC disable safe state t=10s sunny","groups":["E"],"kpis":["E-03"],"stype":"fault_inject"},{"id":"acc_scs_047","name":"ACC disable safe state t=15s sunny","groups":["E"],"kpis":["E-03"],"stype":"fault_inject"},{"id":"acc_scs_048","name":"ACC disable safe state t=20s rain","groups":["E"],"kpis":["E-03"],"stype":"fault_inject"},{"id":"acc_scs_049","name":"ACC disable safe state t=10s fog","groups":["E"],"kpis":["E-03"],"stype":"fault_inject"},{"id":"acc_scs_050","name":"ACC disable safe state t=20s rain","groups":["E"],"kpis":["E-03"],"stype":"fault_inject"},{"id":"acc_scs_051","name":"Cut-out speed fallback sunny day","groups":["E"],"kpis":["E-04"],"stype":"cutin"},{"id":"acc_scs_052","name":"Cut-out speed fallback rain day","groups":["E"],"kpis":["E-04"],"stype":"cutin"},{"id":"acc_scs_053","name":"Cut-out speed fallback fog day","groups":["E"],"kpis":["E-04"],"stype":"cutin"},{"id":"acc_scs_054","name":"Cut-out speed fallback rain night","groups":["E"],"kpis":["E-04"],"stype":"cutin"},{"id":"acc_scs_055","name":"Cut-out speed fallback fog night","groups":["E"],"kpis":["E-04"],"stype":"cutin"},{"id":"acc_scs_056","name":"CAN loss 200ms fallback","groups":["E"],"kpis":["E-05"],"stype":"fault_inject"},{"id":"acc_scs_057","name":"CAN loss 300ms fallback","groups":["E"],"kpis":["E-05"],"stype":"fault_inject"},{"id":"acc_scs_058","name":"CAN loss 400ms fallback","groups":["E"],"kpis":["E-05"],"stype":"fault_inject"},{"id":"acc_scs_059","name":"CAN loss 500ms fallback","groups":["E"],"kpis":["E-05"],"stype":"fault_inject"},{"id":"acc_scs_060","name":"CAN loss 600ms fallback","groups":["E"],"kpis":["E-05"],"stype":"fault_inject"},{"id":"acc_scs_061","name":"Camera fault ACC disable run 1","groups":["E"],"kpis":["E-03","E-04"],"stype":"fault_inject"},{"id":"acc_scs_062","name":"Camera fault ACC disable run 2","groups":["E"],"kpis":["E-03","E-04"],"stype":"fault_inject"},{"id":"acc_scs_063","name":"Camera fault ACC disable run 3","groups":["E"],"kpis":["E-03","E-04"],"stype":"fault_inject"},{"id":"acc_scs_064","name":"Camera fault ACC disable run 4","groups":["E"],"kpis":["E-03","E-04"],"stype":"fault_inject"},{"id":"acc_scs_065","name":"Camera fault ACC disable run 5","groups":["E"],"kpis":["E-03","E-04"],"stype":"fault_inject"},{"id":"acc_scs_066","name":"Low speed ACC stable set=5km/h","groups":["B"],"kpis":["B-01","A-01"],"stype":"boundary"},{"id":"acc_scs_067","name":"Low speed ACC stable set=8km/h","groups":["B"],"kpis":["B-01","A-01"],"stype":"boundary"},{"id":"acc_scs_068","name":"Low speed ACC stable set=10km/h","groups":["B"],"kpis":["B-01","A-01"],"stype":"boundary"},{"id":"acc_scs_069","name":"Low speed ACC stable set=12km/h","groups":["B"],"kpis":["B-01","A-01"],"stype":"boundary"},{"id":"acc_scs_070","name":"Low speed ACC stable set=15km/h","groups":["B"],"kpis":["B-01","A-01"],"stype":"boundary"},{"id":"acc_scs_071","name":"High speed tracking set=80km/h","groups":["B"],"kpis":["B-02","A-03"],"stype":"boundary"},{"id":"acc_scs_072","name":"High speed tracking set=100km/h","groups":["B"],"kpis":["B-02","A-03"],"stype":"boundary"},{"id":"acc_scs_073","name":"High speed tracking set=110km/h","groups":["B"],"kpis":["B-02","A-03"],"stype":"boundary"},{"id":"acc_scs_074","name":"High speed tracking set=120km/h","groups":["B"],"kpis":["B-02","A-03"],"stype":"boundary"},{"id":"acc_scs_075","name":"High speed tracking set=130km/h","groups":["B"],"kpis":["B-02","A-03"],"stype":"boundary"},{"id":"acc_scs_076","name":"Gap switch 1→4 no overshoot","groups":["B"],"kpis":["B-03","A-06"],"stype":"boundary"},{"id":"acc_scs_077","name":"Gap switch 4→1 no overshoot","groups":["B"],"kpis":["B-03","A-06"],"stype":"boundary"},{"id":"acc_scs_078","name":"Gap switch 2→4 no overshoot","groups":["B"],"kpis":["B-03","A-06"],"stype":"boundary"},{"id":"acc_scs_079","name":"Gap switch 1→3 no overshoot","groups":["B"],"kpis":["B-03","A-06"],"stype":"boundary"},{"id":"acc_scs_080","name":"Gap switch 3→1 no overshoot","groups":["B"],"kpis":["B-03","A-06"],"stype":"boundary"},{"id":"acc_scs_081","name":"Close cut-in 4m TV@5m/s","groups":["B"],"kpis":["B-04","A-01","A-02"],"stype":"boundary"},{"id":"acc_scs_082","name":"Close cut-in 3m TV@5m/s","groups":["B"],"kpis":["B-04","A-01","A-02"],"stype":"boundary"},{"id":"acc_scs_083","name":"Close cut-in 4m TV@8m/s","groups":["B"],"kpis":["B-04","A-01","A-02"],"stype":"boundary"},{"id":"acc_scs_084","name":"Close cut-in 3m TV@8m/s","groups":["B"],"kpis":["B-04","A-01","A-02"],"stype":"boundary"},{"id":"acc_scs_085","name":"Close cut-in 4m TV@10m/s","groups":["B"],"kpis":["B-04","A-01","A-02"],"stype":"boundary"},{"id":"acc_scs_086","name":"ECU control cycle time sunny day","groups":["T"],"kpis":["T-03","T-04"],"stype":"cutin"},{"id":"acc_scs_087","name":"ECU control cycle time rain day","groups":["T"],"kpis":["T-03","T-04"],"stype":"cutin"},{"id":"acc_scs_088","name":"ECU control cycle time fog day","groups":["T"],"kpis":["T-03","T-04"],"stype":"cutin"},{"id":"acc_scs_089","name":"ECU control cycle time rain night","groups":["T"],"kpis":["T-03","T-04"],"stype":"cutin"},{"id":"acc_scs_090","name":"ECU control cycle time fog night","groups":["T"],"kpis":["T-03","T-04"],"stype":"cutin"},{"id":"acc_scs_091","name":"Bridge control priority sunny day","groups":["I"],"kpis":["I-01"],"stype":"cutin"},{"id":"acc_scs_092","name":"Bridge control priority rain day","groups":["I"],"kpis":["I-01"],"stype":"cutin"},{"id":"acc_scs_093","name":"Bridge control priority fog day","groups":["I"],"kpis":["I-01"],"stype":"cutin"},{"id":"acc_scs_094","name":"Bridge control priority rain night","groups":["I"],"kpis":["I-01"],"stype":"cutin"},{"id":"acc_scs_095","name":"Bridge control priority fog night","groups":["I"],"kpis":["I-01"],"stype":"cutin"},{"id":"acc_scs_096","name":"Multi-vehicle detect 1 extra NPC","groups":["I"],"kpis":["I-02"],"stype":"integration"},{"id":"acc_scs_097","name":"Multi-vehicle detect 2 extra NPC","groups":["I"],"kpis":["I-02"],"stype":"integration"},{"id":"acc_scs_098","name":"Multi-vehicle detect 1 extra NPC","groups":["I"],"kpis":["I-02"],"stype":"integration"},{"id":"acc_scs_099","name":"Multi-vehicle detect 2 extra NPC","groups":["I"],"kpis":["I-02"],"stype":"integration"},{"id":"acc_scs_100","name":"Multi-vehicle detect 1 extra NPC","groups":["I"],"kpis":["I-02"],"stype":"integration"},{"id":"acc_scs_101","name":"Button sequence: ACC_ON,SPD_UP×5,GAP_UP×2","groups":["I"],"kpis":["I-03"],"stype":"button_inject"},{"id":"acc_scs_102","name":"Button sequence: ACC_ON,SPD_DOWN×3,GAP_DOWN×1","groups":["I"],"kpis":["I-03"],"stype":"button_inject"},{"id":"acc_scs_103","name":"Button sequence: ACC_ON,SPD_UP×10,SPD_DOWN×10","groups":["I"],"kpis":["I-03"],"stype":"button_inject"},{"id":"acc_scs_104","name":"Button sequence: ACC_ON,GAP_UP×3,GAP_DOWN×3","groups":["I"],"kpis":["I-03"],"stype":"button_inject"},{"id":"acc_scs_105","name":"Button sequence: ACC_ON,SPD_UP×2,ACC_OFF,ACC_ON","groups":["I"],"kpis":["I-03"],"stype":"button_inject"},{"id":"acc_scs_106","name":"HUD data vs CAN consistency sunny day","groups":["I"],"kpis":["I-04"],"stype":"integration"},{"id":"acc_scs_107","name":"HUD data vs CAN consistency rain day","groups":["I"],"kpis":["I-04"],"stype":"integration"},{"id":"acc_scs_108","name":"HUD data vs CAN consistency fog day","groups":["I"],"kpis":["I-04"],"stype":"integration"},{"id":"acc_scs_109","name":"HUD data vs CAN consistency rain night","groups":["I"],"kpis":["I-04"],"stype":"integration"},{"id":"acc_scs_110","name":"HUD data vs CAN consistency fog night","groups":["I"],"kpis":["I-04"],"stype":"integration"}];
+
+const GROUP_META = {
+  T:{label:'Real-Time Performance', color:'#2563EB', bg:'#DBEAFE'},
+  A:{label:'Actuation & I/O',       color:'#16A34A', bg:'#DCFCE7'},
+  E:{label:'Fault Handling',        color:'#DC2626', bg:'#FEE2E2'},
+  B:{label:'Boundary Confirmation', color:'#D97706', bg:'#FEF9C3'},
+  I:{label:'Integration Robustness',color:'#7C3AED', bg:'#EDE9FE'},
+};
+
+// Map test_suite KPI codes → kpi_engine names
+const KPI_MAP = {
+  'T-01':'KPI6b_CANLatMean','T-02':'KPI6c_CANLatMax',
+  'T-03':'KPI6a_LoopTiming','T-04':'KPI6a_LoopTiming',
+  'A-01':'KPI1_MinDist',    'A-02':'KPI2_ReactTime',
+  'A-03':'KPI3_SpdTracking','A-04':'KPI4_Hunting',
+  'A-05':'KPI5_ResumeTime', 'A-06':'KPI1_MinDist',
+  'E-01':'KPI7a_CtrlReject','E-03':'KPI7c_SafeState',
+  'E-04':'KPI7d_Fallback',  'E-05':'KPI7b_CANFault',
+  'B-01':'KPI1_MinDist',    'B-02':'KPI3_SpdTracking',
+  'B-03':'KPI1_MinDist',    'B-04':'KPI1_MinDist',
+  'I-01':'KPI7a_CtrlReject','I-02':'KPI1_MinDist',
+  'I-03':'KPI7a_CtrlReject','I-04':'KPI3_SpdTracking',
+};
+
+// ── State ────────────────────────────────────────────────────
+let sel      = new Set(ALL_CASES.map(c=>c.id));
+let fgrp     = 'ALL';
+let nruns    = 1;
+let running  = false;
+let results  = {};
+let logs     = [];
+let curCase  = null;
+let pct      = 0;
+let tab      = 'select';
+let ws       = null;
+let wsOK     = false;
+
+// ── WebSocket ────────────────────────────────────────────────
+function wsDisconnect() {
+  if (ws) {
+    try { ws.close(); } catch(e){}
+    ws = null;
+  }
+  wsOK = false;
+  _everConnected = false;  // ngừng auto-reconnect
+  log('Disconnected by user','warn');
+  render();
+}
+
+function wsConnect() {
+  try {
+    ws = new WebSocket('ws://localhost:9765');
+    ws.onopen  = function(){ wsOK=true; _everConnected=true; log('Connected to test_runner_ws','pass'); render(); };
+    ws.onclose = function(){ wsOK=false; log('Disconnected','warn'); render(); };
+    ws.onerror = function(){ wsOK=false; };
+    ws.onmessage = function(e){
+      var msg = JSON.parse(e.data);
+      if(msg.type==='progress'){
+        pct=msg.pct; curCase=msg.case_id;
+        results[msg.case_id]={status:'RUNNING'};
+      } else if(msg.type==='result'){
+        var kpis={};
+        if(msg.kpis) Object.keys(msg.kpis).forEach(function(k){
+          kpis[k]=msg.kpis[k]===true||msg.kpis[k]===1;
+        });
+        results[msg.case_id]={
+          status:msg.status, kpis:kpis,
+          kpi_fail:msg.kpi_fail||[], duration:msg.duration
+        };
+        log((msg.status==='PASS'?'✓ PASS':'✗ FAIL')+' '+msg.case_id+
+            (msg.kpi_fail&&msg.kpi_fail.length?' — '+msg.kpi_fail.join(', '):'')+
+            ' ('+msg.duration+'s)',
+            msg.status==='PASS'?'pass':'fail');
+      } else if(msg.type==='log'){
+        log(msg.msg, msg.level||'info');
+      } else if(msg.type==='done'){
+        running=false; curCase=null; pct=100;
+        log('Batch done', 'info');
+      }
+      render();
+    };
+  } catch(e){ wsOK=false; }
+}
+
+function wsSend(obj){ if(ws&&ws.readyState===1) ws.send(JSON.stringify(obj)); }
+
+function startRun(){
+  var toRun=[]; sel.forEach(function(id){ toRun.push(id); });
+  if(!toRun.length) return;
+  if(!wsOK){ log('Not connected — run: python3 test_runner_ws.py','warn'); render(); return; }
+  running=true; results={}; logs=[]; pct=0;
+  log('Batch: '+toRun.length+' cases x '+nruns+' runs','info');
+  render();
+  wsSend({action:'start',cases:toRun,runs:nruns});
+}
+function stopRun(){
+  wsSend({action:'stop'});
+  running=false; log('Stop requested','warn'); render();
+}
+
+// ── Helpers ──────────────────────────────────────────────────
+function log(msg,type){
+  var ts=new Date().toLocaleTimeString();
+  logs.push({ts:ts,msg:msg,type:type||'info'});
+  if(logs.length>400) logs=logs.slice(-400);
+}
+
+function filtered(){
+  return fgrp==='ALL'?ALL_CASES:ALL_CASES.filter(function(c){
+    return c.groups.indexOf(fgrp)>=0;
+  });
+}
+
+function calcKpiStats(){
+  var stats={};
+  Object.keys(results).forEach(function(id){
+    var r=results[id];
+    var tc=ALL_CASES.find(function(c){return c.id===id;});
+    if(!tc||!r.status||r.status==='RUNNING') return;
+    tc.kpis.forEach(function(k){
+      if(!stats[k]) stats[k]={pass:0,fail:0,cases:[]};
+      var eng=KPI_MAP[k];
+      var ok;
+      if(r.kpis&&eng&&eng in r.kpis) ok=r.kpis[eng]===true;
+      else ok=r.status==='PASS';
+      if(ok) stats[k].pass++;
+      else{ stats[k].fail++; stats[k].cases.push(id); }
+    });
+  });
+  return stats;
+}
+
+function badge(text, color, bg){
+  var s=document.createElement('span');
+  s.className='badge';
+  s.style.background=bg; s.style.color=color;
+  s.textContent=text;
+  return s;
+}
+
+function el(tag, attrs, children){
+  var e=document.createElement(tag);
+  if(attrs) Object.keys(attrs).forEach(function(k){
+    if(k==='style'&&typeof attrs[k]==='object'){
+      Object.keys(attrs[k]).forEach(function(sk){ e.style[sk]=attrs[k][sk]; });
+    } else if(k==='onclick') e.onclick=attrs[k];
+    else if(k==='className') e.className=attrs[k];
+    else e.setAttribute(k,attrs[k]);
+  });
+  if(children) [].concat(children).forEach(function(c){
+    if(c===null||c===undefined) return;
+    e.appendChild(typeof c==='string'?document.createTextNode(c):c);
+  });
+  return e;
+}
+
+// ── Render ───────────────────────────────────────────────────
+function render(){
+  var app=document.getElementById('app');
+  app.innerHTML='';
+
+  var filt=filtered();
+  var allSel=filt.length>0&&filt.every(function(c){return sel.has(c.id);});
+  var passN=0,failN=0,runN=0;
+  Object.keys(results).forEach(function(id){
+    var s=results[id].status;
+    if(s==='PASS') passN++;
+    else if(s==='FAIL'||s==='ERROR') failN++;
+    if(s&&s!=='RUNNING') runN++;
+  });
+  var ks=calcKpiStats();
+
+  // ── Header ──
+  var hdr=el('div',{className:'card'});
+  var hdr_top=el('div',{style:{display:'flex',alignItems:'center',gap:'12px',marginBottom:'8px'}});
+
+  var title_div=el('div',{style:{flex:'1'}});
+  title_div.appendChild(el('div',{style:{fontSize:'18px',fontWeight:'700',marginBottom:'2px'}},'ACC HIL Test Launcher'));
+  var conn_span=document.createElement('span');
+  conn_span.innerHTML='<span class="conn-dot" style="background:'+(wsOK?'#16A34A':'#DC2626')+'"></span>'
+    +(wsOK?'Connected to test_runner':'Not connected — run: <code>python3 test_runner_ws.py</code>');
+  conn_span.style.fontSize='12px'; conn_span.style.color='#64748b';
+  title_div.appendChild(conn_span);
+  hdr_top.appendChild(title_div);
+
+  var ctrl=el('div',{style:{display:'flex',gap:'8px',alignItems:'center'}});
+  var conn_btn=el('button',{
+    className:'btn-connect',
+    onclick: wsOK ? wsDisconnect : wsConnect
+  }, wsOK ? '✕ Disconnect' : '⚡ Connect');
+  conn_btn.style.background  = wsOK ? '#DC2626' : '#2563EB';
+  conn_btn.style.borderColor = wsOK ? '#DC2626' : '#2563EB';
+  conn_btn.style.fontWeight  = '700';
+  conn_btn.style.animation   = wsOK ? 'none' : 'pulse 1.5s infinite';
+  ctrl.appendChild(conn_btn);
+  ctrl.appendChild(document.createTextNode(' Runs: '));
+  var runs_inp=document.createElement('input');
+  runs_inp.type='number'; runs_inp.min='1'; runs_inp.max='10';
+  runs_inp.value=nruns; runs_inp.style.width='56px';
+  runs_inp.oninput=function(){nruns=parseInt(this.value)||1;};
+  if(running||!wsOK) runs_inp.disabled=true;
+  ctrl.appendChild(runs_inp);
+  if(!running){
+    var start_btn=el('button',{className:'btn-start',onclick:startRun},'▶ Start');
+    if(!wsOK){ start_btn.disabled=true; start_btn.style.opacity='0.4'; start_btn.title='Press Connect first'; }
+    ctrl.appendChild(start_btn);
+  } else {
+    ctrl.appendChild(el('button',{className:'btn-stop',onclick:stopRun},'⏹ Stop'));
+  }
+  hdr_top.appendChild(ctrl);
+  hdr.appendChild(hdr_top);
+
+  // Progress
+  if(running||pct>0){
+    var pb=el('div',{className:'progress-bar'});
+    pb.appendChild(el('div',{className:'progress-fill',style:{width:pct+'%'}}));
+    hdr.appendChild(pb);
+    if(curCase){
+      hdr.appendChild(el('div',{style:{fontSize:'12px',color:'#D97706'}},'▶ '+curCase));
+    }
+  }
+
+  // Summary badges
+  if(runN>0){
+    var summ=el('div',{style:{display:'flex',gap:'8px',marginTop:'8px',flexWrap:'wrap'}});
+    [[runN,'Tested','#374151'],[passN,'Pass','#16A34A'],
+     [failN,'Fail','#DC2626'],
+     [(runN>0?(failN/runN*100).toFixed(1)+'%':'—'),'Fail Rate','#D97706']
+    ].forEach(function(item){
+      var card=el('div',{style:{background:'#f8fafc',border:'1px solid #e2e8f0',
+        borderRadius:'8px',padding:'6px 14px',textAlign:'center',minWidth:'72px'}});
+      card.appendChild(el('div',{style:{fontSize:'20px',fontWeight:'700',color:item[2]}},String(item[0])));
+      card.appendChild(el('div',{style:{fontSize:'11px',color:'#64748b'}},item[1]));
+      summ.appendChild(card);
+    });
+    hdr.appendChild(summ);
+  }
+  app.appendChild(hdr);
+
+  // ── Tabs ──
+  var tabs_div=el('div',{className:'tabs'});
+  [['select','Select Cases'],['results','Results'],['kpi_stats','KPI Stats'],['log','Log']].forEach(function(item){
+    var t=el('button',{className:'tab'+(tab===item[0]?' active':'')},item[1]);
+    if(item[0]==='results'&&failN>0){
+      t.appendChild(el('span',{style:{background:'#DC2626',color:'#fff',borderRadius:'10px',
+        padding:'1px 6px',fontSize:'11px',marginLeft:'4px'}},String(failN)));
+    }
+    t.onclick=(function(k){return function(){tab=k;render();};})(item[0]);
+    tabs_div.appendChild(t);
+  });
+  app.appendChild(tabs_div);
+
+  var content=el('div',{});
+
+  // ── TAB: Select ──────────────────────────────────────────
+  if(tab==='select'){
+    // Group filter buttons
+    var grp_row=el('div',{style:{display:'flex',gap:'6px',flexWrap:'wrap',marginBottom:'10px'}});
+    ['ALL','T','A','E','B','I'].forEach(function(g){
+      var m=GROUP_META[g]||{label:'All Groups',color:'#374151',bg:'#F3F4F6'};
+      var active=fgrp===g;
+      var b=el('button',{},[(active?'● ':'')+g+(g!=='ALL'?' — '+m.label:'')]);
+      b.style.border='1.5px solid '+(active?m.color:'#cbd5e1');
+      b.style.background=active?m.bg:'transparent';
+      b.style.color=active?m.color:'#64748b';
+      b.style.borderRadius='16px'; b.style.fontWeight=active?'700':'400';
+      b.onclick=(function(grp){return function(){fgrp=grp;render();};})(g);
+      grp_row.appendChild(b);
+    });
+    content.appendChild(grp_row);
+
+    // Select all / count row
+    var row2=el('div',{style:{display:'flex',justifyContent:'space-between',
+      alignItems:'center',marginBottom:'8px'}});
+    row2.appendChild(el('span',{style:{fontSize:'12px',color:'#64748b'}},
+      filt.length+' cases | '+sel.size+' selected'));
+    var tog=el('button',{},allSel?'Deselect all':'Select all');
+    tog.onclick=function(){
+      var cur=filtered();
+      var all=cur.every(function(c){return sel.has(c.id);});
+      cur.forEach(function(c){ all?sel.delete(c.id):sel.add(c.id); });
+      render();
+    };
+    row2.appendChild(tog);
+    content.appendChild(row2);
+
+    // Case list
+    var list=el('div',{style:{border:'1px solid #e2e8f0',borderRadius:'8px',
+      maxHeight:'400px',overflowY:'auto'}});
+    filt.forEach(function(tc,i){
+      var grp=tc.groups[0]; var m=GROUP_META[grp]||{};
+      var checked=sel.has(tc.id); var res=results[tc.id];
+      var row=el('div',{style:{display:'flex',alignItems:'center',gap:'10px',
+        padding:'7px 12px',cursor:'pointer',
+        borderTop:i>0?'1px solid #f1f5f9':'none',
+        background:checked?(m.bg||'#f8fafc'):'transparent'}});
+      row.onclick=(function(id){return function(){
+        sel.has(id)?sel.delete(id):sel.add(id); render();
+      };})(tc.id);
+      var cb=document.createElement('input');
+      cb.type='checkbox'; cb.checked=checked; cb.readOnly=true;
+      cb.style.accentColor=m.color||'#2563EB';
+      row.appendChild(cb);
+      row.appendChild(el('span',{style:{fontFamily:'Consolas,monospace',fontSize:'11px',
+        color:m.color||'#374151',width:'108px',flexShrink:'0'}},tc.id));
+      row.appendChild(el('span',{style:{fontSize:'12px',flex:'1'}},tc.name));
+      var badges=el('div',{style:{display:'flex',gap:'3px',flexShrink:'0'}});
+      tc.groups.forEach(function(g){
+        var gm=GROUP_META[g]||{};
+        badges.appendChild(badge(g,gm.color,gm.bg));
+      });
+      row.appendChild(badges);
+      if(res&&res.status){
+        var sc={'PASS':'#16A34A','FAIL':'#DC2626','RUNNING':'#D97706','ERROR':'#DC2626'};
+        row.appendChild(el('span',{style:{fontSize:'11px',fontWeight:'700',
+          color:sc[res.status]||'#374151',width:'48px',textAlign:'right',flexShrink:'0'}},
+          res.status));
+      }
+      list.appendChild(row);
+    });
+    content.appendChild(list);
+  }
+
+  // ── TAB: Results ─────────────────────────────────────────
+  else if(tab==='results'){
+    var fail_cases=Object.keys(results).filter(function(id){
+      return results[id].status==='FAIL';
+    });
+    if(fail_cases.length>0){
+      content.appendChild(el('div',{style:{fontWeight:'700',color:'#DC2626',
+        marginBottom:'6px'}},'Failed Cases ('+fail_cases.length+')'));
+      var ftbl=document.createElement('table');
+      var fhdr=ftbl.insertRow();
+      ['Case ID','Name','KPI Failed','Duration'].forEach(function(h){
+        var th=document.createElement('th'); th.textContent=h; fhdr.appendChild(th);
+      });
+      fail_cases.forEach(function(id){
+        var r=results[id]; var tc=ALL_CASES.find(function(c){return c.id===id;});
+        var row=ftbl.insertRow();
+        row.insertCell().innerHTML='<span style="font-family:Consolas;color:#DC2626">'+id+'</span>';
+        row.insertCell().textContent=tc?tc.name:'';
+        var kf_cell=row.insertCell();
+        (r.kpi_fail||[]).forEach(function(k){
+          kf_cell.appendChild(badge(k,'#DC2626','#FEE2E2'));
+          kf_cell.appendChild(document.createTextNode(' '));
+        });
+        row.insertCell().textContent=(r.duration||'')+'s';
+      });
+      content.appendChild(el('div',{style:{border:'1px solid #e2e8f0',borderRadius:'8px',
+        overflow:'hidden',marginBottom:'14px'}},ftbl));
+    }
+
+    content.appendChild(el('div',{style:{fontWeight:'600',marginBottom:'6px'}},
+      'All Results ('+runN+')'));
+    if(runN===0){
+      content.appendChild(el('div',{style:{padding:'2rem',textAlign:'center',
+        color:'#94a3b8'}},'No results yet — press Start'));
+    } else {
+      var tbl=document.createElement('table');
+      var hrow=tbl.insertRow();
+      ['Case ID','Name','Status','Duration'].forEach(function(h){
+        var th=document.createElement('th'); th.textContent=h; hrow.appendChild(th);
+      });
+      Object.keys(results).forEach(function(id){
+        var r=results[id]; var tc=ALL_CASES.find(function(c){return c.id===id;});
+        var grp=tc?tc.groups[0]:''; var m=GROUP_META[grp]||{};
+        var sc={'PASS':'#16A34A','FAIL':'#DC2626','RUNNING':'#D97706','ERROR':'#6B7280'};
+        var row=tbl.insertRow();
+        row.insertCell().innerHTML='<span style="font-family:Consolas;font-size:11px;color:'+
+          (m.color||'#374151')+'">'+id+'</span>';
+        row.insertCell().textContent=tc?tc.name:'';
+        row.insertCell().innerHTML='<span style="font-weight:700;color:'+(sc[r.status]||'#374151')+'">'+
+          r.status+'</span>';
+        row.insertCell().textContent=(r.duration||'')+'s';
+      });
+      content.appendChild(el('div',{style:{border:'1px solid #e2e8f0',borderRadius:'8px',
+        overflow:'hidden',maxHeight:'420px',overflowY:'auto'}},tbl));
+    }
+  }
+
+  // ── TAB: KPI Stats ───────────────────────────────────────
+  else if(tab==='kpi_stats'){
+    if(Object.keys(ks).length===0){
+      content.appendChild(el('div',{style:{padding:'2rem',textAlign:'center',
+        color:'#94a3b8'}},'Run tests to see KPI statistics'));
+    } else {
+      ['T','A','E','B','I'].forEach(function(grp){
+        var m=GROUP_META[grp];
+        var grp_kpis=Object.keys(ks).filter(function(k){return k.startsWith(grp);});
+        if(!grp_kpis.length) return;
+        var section=el('div',{style:{border:'1px solid #e2e8f0',borderRadius:'8px',
+          overflow:'hidden',marginBottom:'12px'}});
+        section.appendChild(el('div',{style:{padding:'8px 14px',background:m.bg,
+          color:m.color,fontWeight:'700',fontSize:'13px'}},grp+' — '+m.label));
+        grp_kpis.forEach(function(kpi,i){
+          var s=ks[kpi]; var tot=s.pass+s.fail;
+          var fr=tot>0?Math.round(s.fail/tot*100):0;
+          var bw=tot>0?Math.round(s.pass/tot*100):0;
+          var bc=fr>20?'#DC2626':fr>0?'#D97706':'#16A34A';
+          var row=el('div',{style:{padding:'8px 14px',
+            borderTop:i>0?'1px solid #f1f5f9':'none',
+            background:i%2===0?'#f8fafc':'#fff'}});
+          var r1=el('div',{style:{display:'flex',alignItems:'center',gap:'8px',marginBottom:'5px'}});
+          r1.appendChild(el('span',{style:{fontFamily:'Consolas',fontSize:'12px',
+            color:m.color,fontWeight:'700',width:'60px'}},kpi));
+          r1.appendChild(el('span',{style:{fontSize:'12px',flex:'1'}},
+            s.pass+'P / '+s.fail+'F / '+tot+' total'));
+          r1.appendChild(el('span',{style:{fontSize:'12px',fontWeight:'700',
+            color:fr>0?'#DC2626':'#16A34A'}},fr+'% fail'));
+          row.appendChild(r1);
+          var bar=el('div',{className:'kpi-bar-bg'});
+          bar.appendChild(el('div',{className:'kpi-bar-fill',
+            style:{width:bw+'%',background:bc}}));
+          row.appendChild(bar);
+          if(s.cases.length>0){
+            row.appendChild(el('div',{style:{fontSize:'11px',color:'#DC2626',marginTop:'3px'}},
+              'Fail: '+s.cases.slice(0,6).join(', ')+(s.cases.length>6?' +'+(s.cases.length-6)+' more':'')));
+          }
+          section.appendChild(row);
+        });
+        content.appendChild(section);
+      });
+    }
+  }
+
+  // ── TAB: Log ────────────────────────────────────────────
+  else if(tab==='log'){
+    var logbox=el('div',{id:'log-box'});
+    if(logs.length===0){
+      logbox.appendChild(el('span',{style:{color:'#475569'}},'Waiting for test_runner…'));
+    } else {
+      var colors={pass:'#4ade80',fail:'#f87171',warn:'#fbbf24',info:'#94a3b8'};
+      logs.forEach(function(l){
+        var line=document.createElement('div');
+        line.appendChild(el('span',{style:{color:'#475569',marginRight:'8px'}},l.ts));
+        line.appendChild(document.createTextNode(l.msg));
+        line.style.color=colors[l.type]||'#94a3b8';
+        logbox.appendChild(line);
+      });
+    }
+    content.appendChild(logbox);
+    setTimeout(function(){
+      var lb=document.getElementById('log-box');
+      if(lb) lb.scrollTop=lb.scrollHeight;
+    },30);
+  }
+
+  app.appendChild(content);
+}
+
+// ── Init ─────────────────────────────────────────────────────
+window.onload = function(){ render(); };
+// Auto-reconnect chi chay sau khi da connect it nhat 1 lan
+var _everConnected = false;
+setInterval(function(){ if(_everConnected && !wsOK) wsConnect(); }, 5000);
+</script>
+</body>
+</html>

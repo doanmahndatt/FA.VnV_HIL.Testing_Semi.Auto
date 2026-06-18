@@ -1,0 +1,17 @@
+{
+  "rt_loop": {
+    "mean_ms": 0,
+    "max_ms": 0,
+    "p95_ms": 0,
+    "overrun_count": 0,
+    "samples": 0
+  },
+  "can_latency": {
+    "mean_ms": 0,
+    "max_ms": 0,
+    "p95_ms": 0,
+    "samples": 0
+  },
+  "faults": [],
+  "fault_count": 0
+}

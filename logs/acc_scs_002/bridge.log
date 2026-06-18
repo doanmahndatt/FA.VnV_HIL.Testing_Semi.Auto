@@ -1,0 +1,18 @@
+[BRIDGE] Connecting to CARLA...
+[BRIDGE] CARLA connected â€” map=Carla/Maps/Town03
+[BRIDGE] Initialising CAN bus...
+uptime library not available, timestamps are relative to boot time and not to Epoch UTC
+[BRIDGE] CAN bus OK: PCAN_USBBUS1
+[BRIDGE] Waiting for scenario actors from ScenarioRunner...
+[BRIDGE] Map: Carla/Maps/Town03
+[BRIDGE] ev attached id=2227
+[BRIDGE] tv discovered id=2228
+[RX<-DUT 0x400 raw=00 00 00 00 00 00 00 00] ACC=0 AEB=0 mode=0 target=0kph set=0kph gap=1 thr=0% brk=0% str=0.0deg
+[BRIDGE] Running - Ctrl+C to stop
+[BRIDGE] DUT latest CAN mapping active
+[BRIDGE] STM32 buttons:
+         PA3  -> ACC ON/OFF
+         PC13 -> SET SPEED UP
+         PA0  -> SET SPEED DOWN
+         PB1  -> GAP UP
+         PA6  -> GAP DOWN

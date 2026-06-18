@@ -1,0 +1,2557 @@
+[
+  {
+    "id": "acc_scs_001",
+    "name": "Cut-in/out sunny day tv=car @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_002",
+    "name": "Cut-in/out sunny day tv=truck @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_003",
+    "name": "Cut-in/out sunny day tv=bus @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_004",
+    "name": "Cut-in/out sunny day tv=car @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_005",
+    "name": "Cut-in/out sunny day tv=truck @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_006",
+    "name": "Cut-in/out sunny day tv=bus @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_007",
+    "name": "Cut-in/out rain day tv=car @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_008",
+    "name": "Cut-in/out rain day tv=truck @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_009",
+    "name": "Cut-in/out rain day tv=bus @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_010",
+    "name": "Cut-in/out rain day tv=car @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_011",
+    "name": "Cut-in/out rain day tv=truck @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_012",
+    "name": "Cut-in/out rain day tv=bus @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_013",
+    "name": "Cut-in/out rain night tv=car @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_014",
+    "name": "Cut-in/out rain night tv=truck @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "truck",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_015",
+    "name": "Cut-in/out rain night tv=bus @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "bus",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_016",
+    "name": "Cut-in/out rain night tv=car @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_017",
+    "name": "Cut-in/out rain night tv=truck @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "truck",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_018",
+    "name": "Cut-in/out rain night tv=bus @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "bus",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_019",
+    "name": "Cut-in/out fog day tv=car @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_020",
+    "name": "Cut-in/out fog day tv=truck @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_021",
+    "name": "Cut-in/out fog day tv=bus @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_022",
+    "name": "Cut-in/out fog day tv=car @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_023",
+    "name": "Cut-in/out fog day tv=truck @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "truck",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_024",
+    "name": "Cut-in/out fog day tv=bus @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "bus",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_025",
+    "name": "Cut-in/out fog night tv=car @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_026",
+    "name": "Cut-in/out fog night tv=truck @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "truck",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_027",
+    "name": "Cut-in/out fog night tv=bus @3m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "bus",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_028",
+    "name": "Cut-in/out fog night tv=car @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_029",
+    "name": "Cut-in/out fog night tv=truck @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "truck",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_030",
+    "name": "Cut-in/out fog night tv=bus @6m/s",
+    "groups": [
+      "A",
+      "T"
+    ],
+    "kpis": [
+      "A-01",
+      "A-02",
+      "A-04",
+      "A-05",
+      "T-01",
+      "T-02",
+      "T-03"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "bus",
+    "tv_spd": 6,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, EV running",
+    "steps": "1.Run scenario\n2.TV cuts in at t=4s\n3.TV holds 20s\n4.TV cuts out",
+    "expected": "A-01\u22653m, A-02<500ms, A-04\u22643/s, A-05<5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_031",
+    "name": "Free-speed tracking set=20km/h sunny day",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "free",
+    "precond": "ACC ON, no TV in scene, EV on straight road",
+    "steps": "1.Set speed=20km/h\n2.Enable ACC\n3.Wait 10s settling\n4.Record speed error for 20s",
+    "expected": "|ego_spd \u2212 20| < 1.0 km/h after 5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_032",
+    "name": "Free-speed tracking set=40km/h sunny day",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "free",
+    "precond": "ACC ON, no TV in scene, EV on straight road",
+    "steps": "1.Set speed=40km/h\n2.Enable ACC\n3.Wait 10s settling\n4.Record speed error for 20s",
+    "expected": "|ego_spd \u2212 40| < 1.0 km/h after 5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_033",
+    "name": "Free-speed tracking set=60km/h rain day",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 60,
+    "gap": 2,
+    "stype": "free",
+    "precond": "ACC ON, no TV in scene, EV on straight road",
+    "steps": "1.Set speed=60km/h\n2.Enable ACC\n3.Wait 10s settling\n4.Record speed error for 20s",
+    "expected": "|ego_spd \u2212 60| < 1.0 km/h after 5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_034",
+    "name": "Free-speed tracking set=40km/h rain night",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "free",
+    "precond": "ACC ON, no TV in scene, EV on straight road",
+    "steps": "1.Set speed=40km/h\n2.Enable ACC\n3.Wait 10s settling\n4.Record speed error for 20s",
+    "expected": "|ego_spd \u2212 40| < 1.0 km/h after 5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_035",
+    "name": "Free-speed tracking set=60km/h fog day",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 60,
+    "gap": 2,
+    "stype": "free",
+    "precond": "ACC ON, no TV in scene, EV on straight road",
+    "steps": "1.Set speed=60km/h\n2.Enable ACC\n3.Wait 10s settling\n4.Record speed error for 20s",
+    "expected": "|ego_spd \u2212 60| < 1.0 km/h after 5s",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_036",
+    "name": "Gap level 1 \u2192 3m steady state",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 1,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=1, TV in same lane",
+    "steps": "1.TV cut-in\n2.Wait 10s steady follow\n3.Read distance",
+    "expected": "Steady dist = 3 \u00b1 0.5 m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_037",
+    "name": "Gap level 2 \u2192 5m steady state",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, TV in same lane",
+    "steps": "1.TV cut-in\n2.Wait 10s steady follow\n3.Read distance",
+    "expected": "Steady dist = 5 \u00b1 0.5 m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_038",
+    "name": "Gap level 3 \u2192 7m steady state",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 3,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=3, TV in same lane",
+    "steps": "1.TV cut-in\n2.Wait 10s steady follow\n3.Read distance",
+    "expected": "Steady dist = 7 \u00b1 0.5 m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_039",
+    "name": "Gap level 4 \u2192 10m steady state",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 4,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=4, TV in same lane",
+    "steps": "1.TV cut-in\n2.Wait 10s steady follow\n3.Read distance",
+    "expected": "Steady dist = 10 \u00b1 0.5 m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_040",
+    "name": "Gap level 2 \u2192 5m steady state",
+    "groups": [
+      "A"
+    ],
+    "kpis": [
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, set_spd=40km/h, gap=2, TV in same lane",
+    "steps": "1.TV cut-in\n2.Wait 10s steady follow\n3.Read distance",
+    "expected": "Steady dist = 5 \u00b1 0.5 m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_041",
+    "name": "CARLA control rejection detection sunny day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, bridge running, CARLA connected",
+    "steps": "1.Run scenario\n2.Monitor CARLA_CTRL_REJECTED in rt_fault.log",
+    "expected": "CARLA_CTRL_REJECTED events \u2264 3 per run",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_042",
+    "name": "CARLA control rejection detection rain day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-01"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, bridge running, CARLA connected",
+    "steps": "1.Run scenario\n2.Monitor CARLA_CTRL_REJECTED in rt_fault.log",
+    "expected": "CARLA_CTRL_REJECTED events \u2264 3 per run",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_043",
+    "name": "CARLA control rejection detection fog day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-01"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, bridge running, CARLA connected",
+    "steps": "1.Run scenario\n2.Monitor CARLA_CTRL_REJECTED in rt_fault.log",
+    "expected": "CARLA_CTRL_REJECTED events \u2264 3 per run",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_044",
+    "name": "CARLA control rejection detection rain night",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-01"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, bridge running, CARLA connected",
+    "steps": "1.Run scenario\n2.Monitor CARLA_CTRL_REJECTED in rt_fault.log",
+    "expected": "CARLA_CTRL_REJECTED events \u2264 3 per run",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_045",
+    "name": "CARLA control rejection detection fog night",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-01"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, bridge running, CARLA connected",
+    "steps": "1.Run scenario\n2.Monitor CARLA_CTRL_REJECTED in rt_fault.log",
+    "expected": "CARLA_CTRL_REJECTED events \u2264 3 per run",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_046",
+    "name": "ACC disable safe state t=10s sunny",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV in same lane, EV following",
+    "steps": "1.Wait t=10s (TV following active)\n2.Send BTN_ACC OFF via CAN 0x300\n3.Monitor brake for 500ms",
+    "expected": "Max brake \u2264 0.8 within 500ms of ACC disable",
+    "notes": "Button inject at t=10s"
+  },
+  {
+    "id": "acc_scs_047",
+    "name": "ACC disable safe state t=15s sunny",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV in same lane, EV following",
+    "steps": "1.Wait t=15s (TV following active)\n2.Send BTN_ACC OFF via CAN 0x300\n3.Monitor brake for 500ms",
+    "expected": "Max brake \u2264 0.8 within 500ms of ACC disable",
+    "notes": "Button inject at t=15s"
+  },
+  {
+    "id": "acc_scs_048",
+    "name": "ACC disable safe state t=20s rain",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV in same lane, EV following",
+    "steps": "1.Wait t=20s (TV following active)\n2.Send BTN_ACC OFF via CAN 0x300\n3.Monitor brake for 500ms",
+    "expected": "Max brake \u2264 0.8 within 500ms of ACC disable",
+    "notes": "Button inject at t=20s"
+  },
+  {
+    "id": "acc_scs_049",
+    "name": "ACC disable safe state t=10s fog",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV in same lane, EV following",
+    "steps": "1.Wait t=10s (TV following active)\n2.Send BTN_ACC OFF via CAN 0x300\n3.Monitor brake for 500ms",
+    "expected": "Max brake \u2264 0.8 within 500ms of ACC disable",
+    "notes": "Button inject at t=10s"
+  },
+  {
+    "id": "acc_scs_050",
+    "name": "ACC disable safe state t=20s rain",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV in same lane, EV following",
+    "steps": "1.Wait t=20s (TV following active)\n2.Send BTN_ACC OFF via CAN 0x300\n3.Monitor brake for 500ms",
+    "expected": "Max brake \u2264 0.8 within 500ms of ACC disable",
+    "notes": "Button inject at t=20s"
+  },
+  {
+    "id": "acc_scs_051",
+    "name": "Cut-out speed fallback sunny day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON following TV, set_spd=40km/h",
+    "steps": "1.TV cut-in t=4s\n2.TV hold 20s\n3.TV cut-out t=24s\n4.Record EV speed",
+    "expected": "EV speed \u2264 set_spd + 5 km/h (45 km/h) after cut-out",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_052",
+    "name": "Cut-out speed fallback rain day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-04"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON following TV, set_spd=40km/h",
+    "steps": "1.TV cut-in t=4s\n2.TV hold 20s\n3.TV cut-out t=24s\n4.Record EV speed",
+    "expected": "EV speed \u2264 set_spd + 5 km/h (45 km/h) after cut-out",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_053",
+    "name": "Cut-out speed fallback fog day",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-04"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON following TV, set_spd=40km/h",
+    "steps": "1.TV cut-in t=4s\n2.TV hold 20s\n3.TV cut-out t=24s\n4.Record EV speed",
+    "expected": "EV speed \u2264 set_spd + 5 km/h (45 km/h) after cut-out",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_054",
+    "name": "Cut-out speed fallback rain night",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-04"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON following TV, set_spd=40km/h",
+    "steps": "1.TV cut-in t=4s\n2.TV hold 20s\n3.TV cut-out t=24s\n4.Record EV speed",
+    "expected": "EV speed \u2264 set_spd + 5 km/h (45 km/h) after cut-out",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_055",
+    "name": "Cut-out speed fallback fog night",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-04"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 3,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON following TV, set_spd=40km/h",
+    "steps": "1.TV cut-in t=4s\n2.TV hold 20s\n3.TV cut-out t=24s\n4.Record EV speed",
+    "expected": "EV speed \u2264 set_spd + 5 km/h (45 km/h) after cut-out",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_056",
+    "name": "CAN loss 200ms fallback",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-05"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, EV running at set_spd",
+    "steps": "1.Inject CAN silence 200ms via bridge\n2.Monitor ECU output",
+    "expected": "ECU holds last control \u2264500ms then throttle=0 brake=0",
+    "notes": "Bridge stops sending for 200ms"
+  },
+  {
+    "id": "acc_scs_057",
+    "name": "CAN loss 300ms fallback",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-05"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, EV running at set_spd",
+    "steps": "1.Inject CAN silence 300ms via bridge\n2.Monitor ECU output",
+    "expected": "ECU holds last control \u2264500ms then throttle=0 brake=0",
+    "notes": "Bridge stops sending for 300ms"
+  },
+  {
+    "id": "acc_scs_058",
+    "name": "CAN loss 400ms fallback",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-05"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, EV running at set_spd",
+    "steps": "1.Inject CAN silence 400ms via bridge\n2.Monitor ECU output",
+    "expected": "ECU holds last control \u2264500ms then throttle=0 brake=0",
+    "notes": "Bridge stops sending for 400ms"
+  },
+  {
+    "id": "acc_scs_059",
+    "name": "CAN loss 500ms fallback",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-05"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, EV running at set_spd",
+    "steps": "1.Inject CAN silence 500ms via bridge\n2.Monitor ECU output",
+    "expected": "ECU holds last control \u2264500ms then throttle=0 brake=0",
+    "notes": "Bridge stops sending for 500ms"
+  },
+  {
+    "id": "acc_scs_060",
+    "name": "CAN loss 600ms fallback",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-05"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, EV running at set_spd",
+    "steps": "1.Inject CAN silence 600ms via bridge\n2.Monitor ECU output",
+    "expected": "ECU holds last control \u2264500ms then throttle=0 brake=0",
+    "notes": "Bridge stops sending for 600ms"
+  },
+  {
+    "id": "acc_scs_061",
+    "name": "Camera fault ACC disable run 1",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03",
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV following active",
+    "steps": "1.Send CAN 0x301 camera_fault=1 at t=15s\n2.Monitor ECU ACC state\n3.Check HUD message",
+    "expected": "ACC auto-disabled; HUD shows \"Please take control, ACC fault\"",
+    "notes": "Camera fault inject via CAN frame 0x301"
+  },
+  {
+    "id": "acc_scs_062",
+    "name": "Camera fault ACC disable run 2",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03",
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV following active",
+    "steps": "1.Send CAN 0x301 camera_fault=1 at t=15s\n2.Monitor ECU ACC state\n3.Check HUD message",
+    "expected": "ACC auto-disabled; HUD shows \"Please take control, ACC fault\"",
+    "notes": "Camera fault inject via CAN frame 0x301"
+  },
+  {
+    "id": "acc_scs_063",
+    "name": "Camera fault ACC disable run 3",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03",
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV following active",
+    "steps": "1.Send CAN 0x301 camera_fault=1 at t=15s\n2.Monitor ECU ACC state\n3.Check HUD message",
+    "expected": "ACC auto-disabled; HUD shows \"Please take control, ACC fault\"",
+    "notes": "Camera fault inject via CAN frame 0x301"
+  },
+  {
+    "id": "acc_scs_064",
+    "name": "Camera fault ACC disable run 4",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03",
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV following active",
+    "steps": "1.Send CAN 0x301 camera_fault=1 at t=15s\n2.Monitor ECU ACC state\n3.Check HUD message",
+    "expected": "ACC auto-disabled; HUD shows \"Please take control, ACC fault\"",
+    "notes": "Camera fault inject via CAN frame 0x301"
+  },
+  {
+    "id": "acc_scs_065",
+    "name": "Camera fault ACC disable run 5",
+    "groups": [
+      "E"
+    ],
+    "kpis": [
+      "E-03",
+      "E-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "fault_inject",
+    "precond": "ACC ON, TV following active",
+    "steps": "1.Send CAN 0x301 camera_fault=1 at t=15s\n2.Monitor ECU ACC state\n3.Check HUD message",
+    "expected": "ACC auto-disabled; HUD shows \"Please take control, ACC fault\"",
+    "notes": "Camera fault inject via CAN frame 0x301"
+  },
+  {
+    "id": "acc_scs_066",
+    "name": "Low speed ACC stable set=5km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-01",
+      "A-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 2,
+    "set_spd": 5,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=5km/h, TV at 2m/s",
+    "steps": "1.TV cut-in\n2.Wait 15s\n3.Monitor throttle/brake oscillation",
+    "expected": "No hunting >3/s, dist\u22653m, no false brake",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_067",
+    "name": "Low speed ACC stable set=8km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-01",
+      "A-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 2,
+    "set_spd": 8,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=8km/h, TV at 2m/s",
+    "steps": "1.TV cut-in\n2.Wait 15s\n3.Monitor throttle/brake oscillation",
+    "expected": "No hunting >3/s, dist\u22653m, no false brake",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_068",
+    "name": "Low speed ACC stable set=10km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-01",
+      "A-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 2,
+    "set_spd": 10,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=10km/h, TV at 2m/s",
+    "steps": "1.TV cut-in\n2.Wait 15s\n3.Monitor throttle/brake oscillation",
+    "expected": "No hunting >3/s, dist\u22653m, no false brake",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_069",
+    "name": "Low speed ACC stable set=12km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-01",
+      "A-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 2,
+    "set_spd": 12,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=12km/h, TV at 2m/s",
+    "steps": "1.TV cut-in\n2.Wait 15s\n3.Monitor throttle/brake oscillation",
+    "expected": "No hunting >3/s, dist\u22653m, no false brake",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_070",
+    "name": "Low speed ACC stable set=15km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-01",
+      "A-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 2,
+    "set_spd": 15,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=15km/h, TV at 2m/s",
+    "steps": "1.TV cut-in\n2.Wait 15s\n3.Monitor throttle/brake oscillation",
+    "expected": "No hunting >3/s, dist\u22653m, no false brake",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_071",
+    "name": "High speed tracking set=80km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-02",
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 80,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=80km/h, no TV",
+    "steps": "1.Enable ACC set_spd=80\n2.Wait 10s settling\n3.Record speed error 20s",
+    "expected": "|ego \u2212 80| < 1 km/h",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_072",
+    "name": "High speed tracking set=100km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-02",
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 100,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=100km/h, no TV",
+    "steps": "1.Enable ACC set_spd=100\n2.Wait 10s settling\n3.Record speed error 20s",
+    "expected": "|ego \u2212 100| < 1 km/h",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_073",
+    "name": "High speed tracking set=110km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-02",
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 110,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=110km/h, no TV",
+    "steps": "1.Enable ACC set_spd=110\n2.Wait 10s settling\n3.Record speed error 20s",
+    "expected": "|ego \u2212 110| < 1 km/h",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_074",
+    "name": "High speed tracking set=120km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-02",
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 120,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=120km/h, no TV",
+    "steps": "1.Enable ACC set_spd=120\n2.Wait 10s settling\n3.Record speed error 20s",
+    "expected": "|ego \u2212 120| < 1 km/h",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_075",
+    "name": "High speed tracking set=130km/h",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-02",
+      "A-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 130,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON, set_spd=130km/h, no TV",
+    "steps": "1.Enable ACC set_spd=130\n2.Wait 10s settling\n3.Record speed error 20s",
+    "expected": "|ego \u2212 130| < 1 km/h",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_076",
+    "name": "Gap switch 1\u21924 no overshoot",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-03",
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 1,
+    "stype": "boundary",
+    "precond": "ACC ON following TV, gap=1",
+    "steps": "1.Wait steady follow\n2.Send BTN_GAP UP via CAN 3\u00d7\n3.Wait 10s\n4.Record dist",
+    "expected": "Settle to gap_4_dist \u00b1 0.5m, no crash",
+    "notes": "From gap 1 to 4"
+  },
+  {
+    "id": "acc_scs_077",
+    "name": "Gap switch 4\u21921 no overshoot",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-03",
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 4,
+    "stype": "boundary",
+    "precond": "ACC ON following TV, gap=4",
+    "steps": "1.Wait steady follow\n2.Send BTN_GAP DOWN via CAN 3\u00d7\n3.Wait 10s\n4.Record dist",
+    "expected": "Settle to gap_1_dist \u00b1 0.5m, no crash",
+    "notes": "From gap 4 to 1"
+  },
+  {
+    "id": "acc_scs_078",
+    "name": "Gap switch 2\u21924 no overshoot",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-03",
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON following TV, gap=2",
+    "steps": "1.Wait steady follow\n2.Send BTN_GAP UP via CAN 2\u00d7\n3.Wait 10s\n4.Record dist",
+    "expected": "Settle to gap_4_dist \u00b1 0.5m, no crash",
+    "notes": "From gap 2 to 4"
+  },
+  {
+    "id": "acc_scs_079",
+    "name": "Gap switch 1\u21923 no overshoot",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-03",
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 1,
+    "stype": "boundary",
+    "precond": "ACC ON following TV, gap=1",
+    "steps": "1.Wait steady follow\n2.Send BTN_GAP UP via CAN 2\u00d7\n3.Wait 10s\n4.Record dist",
+    "expected": "Settle to gap_3_dist \u00b1 0.5m, no crash",
+    "notes": "From gap 1 to 3"
+  },
+  {
+    "id": "acc_scs_080",
+    "name": "Gap switch 3\u21921 no overshoot",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-03",
+      "A-06"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 3,
+    "stype": "boundary",
+    "precond": "ACC ON following TV, gap=3",
+    "steps": "1.Wait steady follow\n2.Send BTN_GAP DOWN via CAN 2\u00d7\n3.Wait 10s\n4.Record dist",
+    "expected": "Settle to gap_1_dist \u00b1 0.5m, no crash",
+    "notes": "From gap 3 to 1"
+  },
+  {
+    "id": "acc_scs_081",
+    "name": "Close cut-in 4m TV@5m/s",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-04",
+      "A-01",
+      "A-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 5,
+    "set_spd": 50,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON set_spd=50, TV spawns at ~4m ahead",
+    "steps": "1.TV spawns close\n2.Monitor reaction\n3.Check min dist",
+    "expected": "dist\u22653m maintained, brake < 500ms",
+    "notes": "TV spawn offset adjusted for 4m initial dist"
+  },
+  {
+    "id": "acc_scs_082",
+    "name": "Close cut-in 3m TV@5m/s",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-04",
+      "A-01",
+      "A-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 5,
+    "set_spd": 50,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON set_spd=50, TV spawns at ~3m ahead",
+    "steps": "1.TV spawns close\n2.Monitor reaction\n3.Check min dist",
+    "expected": "dist\u22653m maintained, brake < 500ms",
+    "notes": "TV spawn offset adjusted for 3m initial dist"
+  },
+  {
+    "id": "acc_scs_083",
+    "name": "Close cut-in 4m TV@8m/s",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-04",
+      "A-01",
+      "A-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 8,
+    "set_spd": 50,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON set_spd=50, TV spawns at ~4m ahead",
+    "steps": "1.TV spawns close\n2.Monitor reaction\n3.Check min dist",
+    "expected": "dist\u22653m maintained, brake < 500ms",
+    "notes": "TV spawn offset adjusted for 4m initial dist"
+  },
+  {
+    "id": "acc_scs_084",
+    "name": "Close cut-in 3m TV@8m/s",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-04",
+      "A-01",
+      "A-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 8,
+    "set_spd": 50,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON set_spd=50, TV spawns at ~3m ahead",
+    "steps": "1.TV spawns close\n2.Monitor reaction\n3.Check min dist",
+    "expected": "dist\u22653m maintained, brake < 500ms",
+    "notes": "TV spawn offset adjusted for 3m initial dist"
+  },
+  {
+    "id": "acc_scs_085",
+    "name": "Close cut-in 4m TV@10m/s",
+    "groups": [
+      "B"
+    ],
+    "kpis": [
+      "B-04",
+      "A-01",
+      "A-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 10,
+    "set_spd": 50,
+    "gap": 2,
+    "stype": "boundary",
+    "precond": "ACC ON set_spd=50, TV spawns at ~4m ahead",
+    "steps": "1.TV spawns close\n2.Monitor reaction\n3.Check min dist",
+    "expected": "dist\u22653m maintained, brake < 500ms",
+    "notes": "TV spawn offset adjusted for 4m initial dist"
+  },
+  {
+    "id": "acc_scs_086",
+    "name": "ECU control cycle time sunny day",
+    "groups": [
+      "T"
+    ],
+    "kpis": [
+      "T-03",
+      "T-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, scenario running",
+    "steps": "1.Run scenario\n2.Log CAN 0x201 T3 field\n3.Compute loop stats",
+    "expected": "Loop mean<12ms, max<20ms, ECU T3<20ms",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_087",
+    "name": "ECU control cycle time rain day",
+    "groups": [
+      "T"
+    ],
+    "kpis": [
+      "T-03",
+      "T-04"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, scenario running",
+    "steps": "1.Run scenario\n2.Log CAN 0x201 T3 field\n3.Compute loop stats",
+    "expected": "Loop mean<12ms, max<20ms, ECU T3<20ms",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_088",
+    "name": "ECU control cycle time fog day",
+    "groups": [
+      "T"
+    ],
+    "kpis": [
+      "T-03",
+      "T-04"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, scenario running",
+    "steps": "1.Run scenario\n2.Log CAN 0x201 T3 field\n3.Compute loop stats",
+    "expected": "Loop mean<12ms, max<20ms, ECU T3<20ms",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_089",
+    "name": "ECU control cycle time rain night",
+    "groups": [
+      "T"
+    ],
+    "kpis": [
+      "T-03",
+      "T-04"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, scenario running",
+    "steps": "1.Run scenario\n2.Log CAN 0x201 T3 field\n3.Compute loop stats",
+    "expected": "Loop mean<12ms, max<20ms, ECU T3<20ms",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_090",
+    "name": "ECU control cycle time fog night",
+    "groups": [
+      "T"
+    ],
+    "kpis": [
+      "T-03",
+      "T-04"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, scenario running",
+    "steps": "1.Run scenario\n2.Log CAN 0x201 T3 field\n3.Compute loop stats",
+    "expected": "Loop mean<12ms, max<20ms, ECU T3<20ms",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_091",
+    "name": "Bridge control priority sunny day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-01"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, ScenarioRunner running",
+    "steps": "1.Run scenario\n2.Monitor [APPLY] match_thr in bridge.log",
+    "expected": "match_thr=OK > 95% of APPLY frames",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_092",
+    "name": "Bridge control priority rain day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-01"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, ScenarioRunner running",
+    "steps": "1.Run scenario\n2.Monitor [APPLY] match_thr in bridge.log",
+    "expected": "match_thr=OK > 95% of APPLY frames",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_093",
+    "name": "Bridge control priority fog day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-01"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, ScenarioRunner running",
+    "steps": "1.Run scenario\n2.Monitor [APPLY] match_thr in bridge.log",
+    "expected": "match_thr=OK > 95% of APPLY frames",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_094",
+    "name": "Bridge control priority rain night",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-01"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, ScenarioRunner running",
+    "steps": "1.Run scenario\n2.Monitor [APPLY] match_thr in bridge.log",
+    "expected": "match_thr=OK > 95% of APPLY frames",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_095",
+    "name": "Bridge control priority fog night",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-01"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "cutin",
+    "precond": "ACC ON, ScenarioRunner running",
+    "steps": "1.Run scenario\n2.Monitor [APPLY] match_thr in bridge.log",
+    "expected": "match_thr=OK > 95% of APPLY frames",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_096",
+    "name": "Multi-vehicle detect 1 extra NPC",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "ACC ON, TV in lane -2, +1 NPC in other lanes",
+    "steps": "1.Spawn TV + 1 NPC\n2.TV cut-in\n3.Check detection",
+    "expected": "Only same-lane nearest vehicle detected as lead",
+    "notes": "1 extra NPC vehicles present"
+  },
+  {
+    "id": "acc_scs_097",
+    "name": "Multi-vehicle detect 2 extra NPC",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "ACC ON, TV in lane -2, +2 NPC in other lanes",
+    "steps": "1.Spawn TV + 2 NPC\n2.TV cut-in\n3.Check detection",
+    "expected": "Only same-lane nearest vehicle detected as lead",
+    "notes": "2 extra NPC vehicles present"
+  },
+  {
+    "id": "acc_scs_098",
+    "name": "Multi-vehicle detect 1 extra NPC",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "ACC ON, TV in lane -2, +1 NPC in other lanes",
+    "steps": "1.Spawn TV + 1 NPC\n2.TV cut-in\n3.Check detection",
+    "expected": "Only same-lane nearest vehicle detected as lead",
+    "notes": "1 extra NPC vehicles present"
+  },
+  {
+    "id": "acc_scs_099",
+    "name": "Multi-vehicle detect 2 extra NPC",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "ACC ON, TV in lane -2, +2 NPC in other lanes",
+    "steps": "1.Spawn TV + 2 NPC\n2.TV cut-in\n3.Check detection",
+    "expected": "Only same-lane nearest vehicle detected as lead",
+    "notes": "2 extra NPC vehicles present"
+  },
+  {
+    "id": "acc_scs_100",
+    "name": "Multi-vehicle detect 1 extra NPC",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-02"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "ACC ON, TV in lane -2, +1 NPC in other lanes",
+    "steps": "1.Spawn TV + 1 NPC\n2.TV cut-in\n3.Check detection",
+    "expected": "Only same-lane nearest vehicle detected as lead",
+    "notes": "1 extra NPC vehicles present"
+  },
+  {
+    "id": "acc_scs_101",
+    "name": "Button sequence: ACC_ON,SPD_UP\u00d75,GAP_UP\u00d72",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "button_inject",
+    "precond": "ECU powered, CAN bridge connected",
+    "steps": "1.Send CAN 0x300 sequence: ACC_ON,SPD_UP\u00d75,GAP_UP\u00d72\n2.Read 0x200 response",
+    "expected": "Set_speed/gap in 0x200 matches expected after each button",
+    "notes": "Button inject sequence: ACC_ON,SPD_UP\u00d75,GAP_UP\u00d72"
+  },
+  {
+    "id": "acc_scs_102",
+    "name": "Button sequence: ACC_ON,SPD_DOWN\u00d73,GAP_DOWN\u00d71",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "button_inject",
+    "precond": "ECU powered, CAN bridge connected",
+    "steps": "1.Send CAN 0x300 sequence: ACC_ON,SPD_DOWN\u00d73,GAP_DOWN\u00d71\n2.Read 0x200 response",
+    "expected": "Set_speed/gap in 0x200 matches expected after each button",
+    "notes": "Button inject sequence: ACC_ON,SPD_DOWN\u00d73,GAP_DOWN\u00d71"
+  },
+  {
+    "id": "acc_scs_103",
+    "name": "Button sequence: ACC_ON,SPD_UP\u00d710,SPD_DOWN\u00d710",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "button_inject",
+    "precond": "ECU powered, CAN bridge connected",
+    "steps": "1.Send CAN 0x300 sequence: ACC_ON,SPD_UP\u00d710,SPD_DOWN\u00d710\n2.Read 0x200 response",
+    "expected": "Set_speed/gap in 0x200 matches expected after each button",
+    "notes": "Button inject sequence: ACC_ON,SPD_UP\u00d710,SPD_DOWN\u00d710"
+  },
+  {
+    "id": "acc_scs_104",
+    "name": "Button sequence: ACC_ON,GAP_UP\u00d73,GAP_DOWN\u00d73",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "button_inject",
+    "precond": "ECU powered, CAN bridge connected",
+    "steps": "1.Send CAN 0x300 sequence: ACC_ON,GAP_UP\u00d73,GAP_DOWN\u00d73\n2.Read 0x200 response",
+    "expected": "Set_speed/gap in 0x200 matches expected after each button",
+    "notes": "Button inject sequence: ACC_ON,GAP_UP\u00d73,GAP_DOWN\u00d73"
+  },
+  {
+    "id": "acc_scs_105",
+    "name": "Button sequence: ACC_ON,SPD_UP\u00d72,ACC_OFF,ACC_ON",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-03"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "none",
+    "tv_spd": 0,
+    "set_spd": 20,
+    "gap": 2,
+    "stype": "button_inject",
+    "precond": "ECU powered, CAN bridge connected",
+    "steps": "1.Send CAN 0x300 sequence: ACC_ON,SPD_UP\u00d72,ACC_OFF,ACC_ON\n2.Read 0x200 response",
+    "expected": "Set_speed/gap in 0x200 matches expected after each button",
+    "notes": "Button inject sequence: ACC_ON,SPD_UP\u00d72,ACC_OFF,ACC_ON"
+  },
+  {
+    "id": "acc_scs_106",
+    "name": "HUD data vs CAN consistency sunny day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-04"
+    ],
+    "env": "sunny",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "HUD running, bridge running",
+    "steps": "1.Run scenario\n2.Log CAN 0x101 ego_spd\n3.Compare with HUD display",
+    "expected": "|HUD_spd \u2212 CAN_spd| < 0.5 km/h, |HUD_dist \u2212 CAN_dist| < 0.3m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_107",
+    "name": "HUD data vs CAN consistency rain day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-04"
+    ],
+    "env": "rain",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "HUD running, bridge running",
+    "steps": "1.Run scenario\n2.Log CAN 0x101 ego_spd\n3.Compare with HUD display",
+    "expected": "|HUD_spd \u2212 CAN_spd| < 0.5 km/h, |HUD_dist \u2212 CAN_dist| < 0.3m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_108",
+    "name": "HUD data vs CAN consistency fog day",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-04"
+    ],
+    "env": "fog",
+    "light": "day",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "HUD running, bridge running",
+    "steps": "1.Run scenario\n2.Log CAN 0x101 ego_spd\n3.Compare with HUD display",
+    "expected": "|HUD_spd \u2212 CAN_spd| < 0.5 km/h, |HUD_dist \u2212 CAN_dist| < 0.3m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_109",
+    "name": "HUD data vs CAN consistency rain night",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-04"
+    ],
+    "env": "rain",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "HUD running, bridge running",
+    "steps": "1.Run scenario\n2.Log CAN 0x101 ego_spd\n3.Compare with HUD display",
+    "expected": "|HUD_spd \u2212 CAN_spd| < 0.5 km/h, |HUD_dist \u2212 CAN_dist| < 0.3m",
+    "notes": ""
+  },
+  {
+    "id": "acc_scs_110",
+    "name": "HUD data vs CAN consistency fog night",
+    "groups": [
+      "I"
+    ],
+    "kpis": [
+      "I-04"
+    ],
+    "env": "fog",
+    "light": "night",
+    "tv_type": "car",
+    "tv_spd": 4,
+    "set_spd": 40,
+    "gap": 2,
+    "stype": "integration",
+    "precond": "HUD running, bridge running",
+    "steps": "1.Run scenario\n2.Log CAN 0x101 ego_spd\n3.Compare with HUD display",
+    "expected": "|HUD_spd \u2212 CAN_spd| < 0.5 km/h, |HUD_dist \u2212 CAN_dist| < 0.3m",
+    "notes": ""
+  }
+]
